@@ -55,8 +55,8 @@ MoMo_REST_API/
 1. Clone the repo and go into it:
    ```bash
    git clone <your-repo-url>
-   git clone <https://github.com/Elvireak/MoMo_REST_API>
-   cd MoMo_REST_API
+   git clone <https://github.com/Elvireak/MoMo_REST_API_repo>
+   cd MoMo_REST_API_repo
    ```
 2. Make sure `modified_sms_v2.xml` is in the main folder of the repo.
 3. Create the JSON data from the XML:
